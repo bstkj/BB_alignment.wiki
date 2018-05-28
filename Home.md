@@ -13,7 +13,7 @@ They study how abnormalities in the spatial distribution of basal bodies affect 
 <br>
 <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Tetrahymena_thermophila.png" height="512" width="323">
 
-_By see source - Robinson R (2006) Ciliate Genome Sequence Reveals Unique Features of a Model Eukaryote. PLoS Biol 4(9): e304. doi:10.1371/journal.pbio.0040304, CC BY 2.5, https://commons.wikimedia.org/w/index.php?curid=1479145_
+_By Robinson R (2006) Ciliate Genome Sequence Reveals Unique Features of a Model Eukaryote. PLoS Biol 4(9): e304. doi:10.1371/journal.pbio.0040304, CC BY 2.5, https://commons.wikimedia.org/w/index.php?curid=1479145_
 <br>
 <br>
 In order to talk about "abnormalities", we need to establish a well-defined notion of "normality".
